@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+:root {
+    --bg: #0c0c0b;
+    --bg2: #141413;
+    --bg3: #1c1c1a;
+    --text-color: #f0ede6;
+    --text-muted: #8a8880;
+    --accent: #c8a96e;
+    --accent-dim: rgba(200,169,110,0.15);
+    --border: rgba(240,237,230,0.08);
+    --border-hover: rgba(200,169,110,0.4);
+    --radius: 4px;
+}
+
+body{
+    background-color: var(--bg);
+}
